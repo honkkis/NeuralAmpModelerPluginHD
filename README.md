@@ -1,3 +1,8 @@
+# NEWS 2026-06-25: A new NAM Oversampling plugin has arrived
+
+Carmelo Di Lio has created a new plugin that can perfectly oversample ANY NAM amp model. Please consider using it! You can access it here: https://github.com/DLC86/NAM-Oversampler
+
+
 # Neural Amp Modeler Plug-in with added HD antialias filter
 
 Either compile as instructed below.
